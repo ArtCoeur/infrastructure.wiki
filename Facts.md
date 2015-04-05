@@ -28,3 +28,15 @@ A new word has been extracted from a board
 # cell.updated
 cell has a number (1-26) and a single solved letter (a-z)
 words contain multiple cells
+
+    { 
+      board: id,
+      name: "cell.updated",
+      data : {
+        body : {
+            number: 15,
+            letter: "j"
+            },
+        type: "application/json"
+      }
+    }
