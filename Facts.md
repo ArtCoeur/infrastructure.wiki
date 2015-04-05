@@ -40,3 +40,11 @@ words contain multiple cells
         type: "application/json"
       }
     }
+
+# board.solved
+Sent when all cells for a board have been solved
+
+    { 
+      board: id,
+      name: "board.solved"
+    }
