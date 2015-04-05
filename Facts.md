@@ -2,12 +2,15 @@
 A new board with a unique id has entered the system
 
     { 
-      board:id,
-      name:"board.new",
-      body : {
-        board: [[]],
+      board: id,
+      name: "board.new",
+      data : {
+        body : {
+            board: [[]],
+            solved: {21: "r", 11: "s"}
+            },
         type: "application/json"
-        }
+      }
     }
 
 # word.new
