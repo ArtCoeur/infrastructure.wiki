@@ -1,13 +1,26 @@
 # board.new
 A new board with a unique id has entered the system
 
-    { board:id,
+    { 
+      board:id,
       name:"board.new",
-      body : {}
+      body : {
+        board: [[]],
+        type: "application/json"
+        }
     }
 
 # word.new
 A new word has been extracted from a board
+
+    { 
+      board:id,
+      name: "word.new",
+      data: {
+        body: [1,4,21,16,2,7],
+        type: "application/json"
+        }
+    }
 
 # cell.updated
 cell has a number (1-26) and a single solved letter (a-z)
