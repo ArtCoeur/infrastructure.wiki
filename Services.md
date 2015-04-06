@@ -5,8 +5,7 @@
 * **kibana**
 
 # Infrastructure
-* **entry**: 
- ** endpoint to post board data to, publishes board.new facts
+* **entry**: endpoint to post board data to, publishes board.new facts
 * **board**: parses data, publishes word.new and cell.updated facts
 * **dictionary**: provides service to find words matching patterns
 * **word-pattern**: provides service to generate a word pattern for a board
