@@ -1,14 +1,12 @@
 # board.new
-A new board with a unique id has entered the system
+A new board with a unique id has entered the system.
+data.body maybe be a json object or an xml string, depending on the type
 
     { 
       board: id,
       name: "board.new",
       data : {
-        body : {
-            board: [[]],
-            solved: {21: "r", 11: "s"}
-            },
+        body : $data,
         type: "application/json"
       }
     }
