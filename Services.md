@@ -5,14 +5,15 @@
 * **kibana**
 
 # Infrastructure
-* **entry** : endpoint to post board data to, publishes board.new facts
-* **board** : parses data, publishes word.new and cell.updated facts
-* **dictionary** : provides service to find words matching patterns
+* **entry**: 
+** endpoint to post board data to, publishes board.new facts
+* **board**: parses data, publishes word.new and cell.updated facts
+* **dictionary**: provides service to find words matching patterns
 * **word-pattern**: provides service to generate a word pattern for a board
 
 # Solvers
-* most-solved: for each cell-changed fact, tries to solve the word with the most solved cells (by percentage or absolute number?)
-* longest-word: for each cell-changed fact, tries to solve the longest, unsolved word on the board
-* shortest-word: for each cell-changed fact, tries to solve the shorest, unsolved word on the board
+* **most-solved**: for each cell.updated fact, tries to solve the word with the most solved cells (by percentage or absolute number?)
+* **longest-word**: for each cell.updated fact, tries to solve the longest, unsolved word on the board
+* **shortest-word**: for each cell.updated fact, tries to solve the shortest, unsolved word on the board
 
-Each solver services publishes cell-changed facts
+Each solver services publishes cell.updated facts
