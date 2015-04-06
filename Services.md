@@ -1,14 +1,14 @@
 # Third party
-* rabbitmq
-* logstash
-* elastic search
-* kibana
+* **rabbitmq**
+* **logstash**
+* **elastic search**
+* **kibana**
 
 # Infrastructure
-* entry - endpoint to post board data to, publishes board.new facts
-* board - parses data, publishes word.new and cell.updated facts
-* dictionary - provides service to find words matching patterns
-* word-pattern - provides service to generate a word pattern for a board
+* **entry** : endpoint to post board data to, publishes board.new facts
+* **board** : parses data, publishes word.new and cell.updated facts
+* **dictionary** : provides service to find words matching patterns
+* **word-pattern**: provides service to generate a word pattern for a board
 
 # Solvers
 * most-solved: for each cell-changed fact, tries to solve the word with the most solved cells (by percentage or absolute number?)
